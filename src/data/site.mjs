@@ -2,11 +2,11 @@
 export const SITE = {
   name: "GlowNest Beauty",
   // Live site ka base URL — canonical tags, sitemap.xml aur robots.txt isi se bante hain.
-  url: "https://glownestbeauty.in",
+  url: "https://glownestbeauty.online",
   tagline: "Beauty • Skincare • Store Finds",
   description:
     "GlowNest Beauty is a beauty and shopping blog — honest skincare routines, makeup guides and budget affiliate picks from Meesho, Flipkart, Myntra, Amazon and Kindle, written in plain English.",
-  email: "hello@glownestbeauty.in",
+  email: "hello@glownestbeauty.online",
   owner: "Ranu Mashram",
   author: "Ranu Mashram",
   authorRole: "Founder & Editor",

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 92" width="340" height="92" role="img" aria-label="GlowNest Beauty">
+  <defs>
+    <linearGradient id="gnGradL" x1="6" y1="2" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ECAEB8"/>
+      <stop offset=".52" stop-color="#C2546B"/>
+      <stop offset="1" stop-color="#9C324D"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(10 14)">
+    <circle cx="32" cy="32" r="32" fill="url(#gnGradL)"/>
+    <ellipse cx="22" cy="13" rx="15" ry="9" fill="#fff" opacity=".13"/>
+    <g fill="none" stroke="#FFF7F3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M15.2 37.6c1 11 7.7 19 16.8 19s15.8-8 16.8-19" stroke-width="2.9"/>
+      <ellipse cx="32" cy="37.6" rx="16.8" ry="4.6" stroke-width="2.5"/>
+      <g stroke-width="1.5" opacity=".55">
+        <path d="M22.4 44.6l4 2.6"/>
+        <path d="M41.6 44.6l-4 2.6"/>
+        <path d="M26.6 50.4l3.4 2.2"/>
+        <path d="M37.4 50.4l-3.4 2.2"/>
+      </g>
+    </g>
+    <g fill="#FFF7F3">
+      <ellipse cx="32" cy="21.6" rx="3.3" ry="5.3" transform="rotate(0 32 27)"/>
+      <ellipse cx="32" cy="21.6" rx="3.3" ry="5.3" transform="rotate(72 32 27)"/>
+      <ellipse cx="32" cy="21.6" rx="3.3" ry="5.3" transform="rotate(144 32 27)"/>
+      <ellipse cx="32" cy="21.6" rx="3.3" ry="5.3" transform="rotate(216 32 27)"/>
+      <ellipse cx="32" cy="21.6" rx="3.3" ry="5.3" transform="rotate(288 32 27)"/>
+    </g>
+    <circle cx="32" cy="27" r="2.9" fill="#F6D4A1"/>
+    <path d="M11.8 19.6l.85 2.15 2.15.85-2.15.85-.85 2.15-.85-2.15-2.15-.85 2.15-.85z" fill="#FFF7F3" opacity=".9"/>
+    <path d="M52.2 19.6l.85 2.15 2.15.85-2.15.85-.85 2.15-.85-2.15-2.15-.85 2.15-.85z" fill="#FFF7F3" opacity=".9"/>
+  </g>
+  <text x="102" y="50" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#3B2A2E" letter-spacing="0.5">GlowNest</text>
+  <text x="104" y="70" font-family="'Trebuchet MS', Arial, sans-serif" font-size="10.5" fill="#B08B90" letter-spacing="5.2">BEAUTY</text>
+</svg>

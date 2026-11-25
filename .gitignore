@@ -1,0 +1,10 @@
+# local dev only — GitHub Pages pe nahi jaana chahiye
+.server.log
+.server.pid
+.cloud-attachments/
+.freebuff/
+node_modules/
+
+# OS junk
+.DS_Store
+Thumbs.db

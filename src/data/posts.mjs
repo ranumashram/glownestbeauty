@@ -8,6 +8,7 @@
 export const POSTS = [
   {
     slug: "monsoon-skincare-routine",
+    seoTitle: "Monsoon Skincare Routine for Oily Skin | GlowNest Beauty",
     title: "Monsoon Skincare Routine: How to Keep Skin Oil-Free and Glowing in the Rain",
     category: "Skincare",
     date: "2026-11-18",
@@ -15,7 +16,7 @@ export const POSTS = [
     image: "skincare.jpg",
     featured: true,
     excerpt:
-      "Humidity, sweat and air-conditioning all hit your skin at once during the rainy season. Here is a simple five-step routine that keeps oiliness and dullness in check.",
+      "Humidity, sweat and air-conditioning all hit your skin at once in the rainy season. A simple four-step monsoon skincare routine that controls oil and dullness.",
     tags: ["monsoon skincare", "oily skin", "budget skincare", "daily routine"],
     body: `
       <p>Everyone loves the first rain, but your skin usually does not. Step outside and humidity makes your face feel sticky; sit in an air-conditioned room and it suddenly feels tight and dry. That is why monsoon brings <strong>oily skin and breakouts</strong> together.</p>
@@ -73,6 +74,7 @@ export const POSTS = [
   },
   {
     slug: "meesho-face-serum-under-300",
+    seoTitle: "Best Face Serum Under ₹300 on Meesho | GlowNest Beauty",
     title: "Best Face Serum Under ₹300 on Meesho: What to Check Before You Buy",
     category: "Meesho Finds",
     date: "2026-11-12",
@@ -130,11 +132,16 @@ export const POSTS = [
         </div>
       </div>
 
+      <h2>Storing It Right</h2>
+      <p>Half the serums people abandon were simply stored badly. Keep the bottle away from the bathroom mirror's heat and direct sunlight, close the cap tightly, and use it within the period printed on the pack. A serum that has changed colour or smells different belongs in the bin, not on your face.</p>
+      <p>Want a routine to slot it into? Start with the <a href="posts/monsoon-skincare-routine.html">monsoon skincare routine</a>, then browse <a href="shop.html?store=meesho">all Meesho beauty picks</a> when you are ready for the next step.</p>
+
       <p>Remember: a serum is not magic. It takes six to eight weeks of regular use to see a change, and switching products every two weeks is the most common reason people see no results.</p>
     `,
   },
   {
     slug: "5-minute-college-makeup",
+    seoTitle: "Quick 5-Minute College Makeup Routine | GlowNest Beauty",
     title: "5-Minute Makeup Routine for College (Full Look Under ₹500)",
     category: "Makeup",
     date: "2026-11-05",
@@ -188,11 +195,22 @@ export const POSTS = [
         </div>
       </div>
 
+      <h2>What to Keep in Your Bag</h2>
+      <p>A five-minute look needs a five-item touch-up kit, nothing more: lip tint, compact or blotting papers, kajal, a small concealer and a hair clip. Everything else stays at home — the goal is to fix the look in a college washroom mirror, not to redo it.</p>
+      <p>Two habits keep it quick: keep the kit in one pouch so you never hunt for it, and wash the sponge or brush once a week so the base does not break you out.</p>
+      <p>If the skincare side is still not sorted, read the <a href="posts/monsoon-skincare-routine.html">monsoon skincare routine</a> first, and see <a href="shop.html">budget makeup picks</a> for the rest of the kit.</p>
+
+      <div class="callout">
+        <strong>If you only have three minutes</strong>
+        <p>Skip the mascara and spend those seconds on concealer and lip tint. Base and lips decide how awake you look in classroom light — the lashes can wait for the weekend.</p>
+      </div>
+
       <p>Makeup is supposed to make you feel comfortable, not perfect. Whatever look makes you feel confident is the right one.</p>
     `,
   },
   {
     slug: "budget-hair-care-routine",
+    seoTitle: "Budget Hair Care Plan for Monsoon | GlowNest Beauty",
     title: "Budget Hair Care: A ₹500 Monsoon Hair Fall Plan",
     category: "Hair Care",
     date: "2026-10-28",
@@ -242,6 +260,11 @@ export const POSTS = [
       <p><strong>Fenugreek paste:</strong> soak overnight, blend, apply for twenty minutes. Adds shine.</p>
       <p>Never apply lemon juice directly to the scalp — it strips natural oils and burns.</p>
 
+      <h2>Scalp Care Between Washes</h2>
+      <p>The scalp decides most of the result, and it needs very little: a two-minute massage with your fingertips (not nails) before oiling, a clean comb, and a washed pillow cover every week. If the scalp itches, flakes or feels sore, treat that first — no serum fixes an inflamed scalp.</p>
+      <p>Small habits matter too: tight ponytails pulled at the same spot, blow-drying wet roots on high heat, and brushing from the top down instead of from the ends up. Each one adds breakage that looks like hair fall.</p>
+      <p>If thinning is the main worry, read the <a href="posts/liposomal-hair-supplement-thinning-hair.html">honest look at hair supplements</a>, and pick up the basics from <a href="shop.html?store=meesho">Meesho hair care finds</a>.</p>
+
       <div class="affiliate-box">
         <img src="assets/images/haircare.jpg" alt="Hair oil and wooden comb" loading="lazy">
         <div>
@@ -256,13 +279,14 @@ export const POSTS = [
   },
   {
     slug: "glow-ke-gharelu-upay",
+    seoTitle: "Glow Ke Gharelu Upay for Everyday Skin | GlowNest Beauty",
     title: "7 Home Remedies for Glowing Skin That Actually Work (And 3 That Do Not)",
     category: "Skincare",
     date: "2026-10-20",
     readTime: "8 min read",
     image: "hero.jpg",
     excerpt:
-      "Besan, turmeric, aloe vera, rose water — your kitchen already has a skincare kit. Here is what is safe, what is a waste of time, and what can actually harm your skin.",
+      "Home remedies that actually help with dullness, tan and dry patches — plus three popular ones to skip. A simple weekly glow routine using your own kitchen.",
     tags: ["home remedies", "natural skincare", "glow tips", "diy"],
     body: `
       <p>Every week brings a new DIY hack on Instagram. Some genuinely help, others make your skin worse. Here are seven remedies that make sense, plus three that do not.</p>
@@ -298,11 +322,25 @@ export const POSTS = [
         <p>Patch test every new remedy. If you feel burning, see red bumps or swelling, wash it off and avoid new products for three or four days.</p>
       </div>
 
+      <h2>How to Use These in One Week</h2>
+      <p>Home remedies work best when they are not stacked on the same day. A simple plan keeps the skin calm instead of confused:</p>
+      <ul>
+        <li><strong>Monday:</strong> besan and curd ubtan, ten minutes, then moisturiser.</li>
+        <li><strong>Wednesday:</strong> rose water in the morning, honey on any active spot at night.</li>
+        <li><strong>Friday:</strong> aloe vera gel for fifteen minutes if the skin feels warm or irritated.</li>
+        <li><strong>Every day:</strong> sunscreen in the morning and enough water through the day.</li>
+      </ul>
+
+      <h2>What to Do the Morning After</h2>
+      <p>If your skin feels tight or looks red the next day, skip the remedy for a week and go back to a plain cleanser and moisturiser. Kitchen ingredients are gentle, not risk-free — a patch test on the jawline still matters.</p>
+      <p>For the store-bought basics that pair with these remedies, see the <a href="posts/monsoon-skincare-routine.html">monsoon skincare routine</a> and the <a href="shop.html">budget shop page</a>.</p>
+
       <p>Home remedies are good support, but for acne, pigmentation or eczema, a dermatologist comes first. Kitchen ingredients are not a replacement for a doctor.</p>
     `,
   },
   {
     slug: "meesho-saree-look-under-700",
+    seoTitle: "Meesho Saree Look Under ₹700 for Functions | GlowNest Beauty",
     title: "Meesho Saree Looks: An Elegant Function-Ready Look Under ₹700",
     category: "Meesho Finds",
     date: "2026-10-12",
@@ -356,18 +394,27 @@ export const POSTS = [
         </div>
       </div>
 
+      <h2>Blouse and Petticoat, Sorted</h2>
+      <p>Most first-time saree buyers underestimate the blouse. Measure your bust and waist properly, keep a little margin in the seams, and get the hooks done by a tailor rather than a safety pin. A blouse that sits flat at the back changes how the whole saree looks.</p>
+      <p>For the petticoat, pick a shade close to your saree so it does not show through light fabrics, and check that the drawstring sits at your natural waist, not your hips. If you already own one in white or cream, reuse it — nobody sees it.</p>
+
+      <h2>Packing and Repeat Wear</h2>
+      <p>Georgette and chiffon crease in a bag. Roll the saree instead of folding it, keep the pleats pinned, and hang it out for an hour before wearing. After the function, dry-clean or hand wash in cold water depending on the fabric, and never wring it.</p>
+      <p>One saree, two looks: change the blouse colour and jewellery for the next function and it reads as a new outfit. More styling ideas sit in the <a href="blog.html?cat=Meesho%20Finds">Meesho finds section</a>.</p>
+
       <p>An elegant look comes from fit and styling, not from an expensive label. With a little planning, a small budget is enough.</p>
     `,
   },
   {
     slug: "beauty-blog-affiliate-start",
+    seoTitle: "Meesho Affiliate for Beauty Blogs | GlowNest Beauty",
     title: "How to Start Earning from Meesho Affiliate with a Beauty Blog (Beginner Guide)",
     category: "Blogging",
     date: "2026-11-22",
     readTime: "9 min read",
     image: "meesho.jpg",
     excerpt:
-      "A beauty niche plus affiliate links is one of the most practical combinations for an Indian audience. Here is the setup, content plan, link workflow and traffic plan — step by step.",
+      "A beauty niche plus affiliate links works well for an Indian audience. The setup, three post types, link workflow and traffic plan — explained step by step.",
     tags: ["affiliate marketing", "beauty blog", "meesho affiliate", "blogging"],
     body: `
       <p>If you enjoy beauty products and like writing, affiliate marketing is a realistic way to earn from it. In India, demand for budget beauty products is huge, and shoppers actively look for reviews before buying.</p>
@@ -429,13 +476,14 @@ export const POSTS = [
   },
   {
     slug: "flipkart-myntra-amazon-meesho-kahan-se-sasta",
+    seoTitle: "Where Are Beauty Products Cheaper? | GlowNest Beauty",
     title: "Flipkart vs Myntra vs Amazon vs Meesho: Where Are Beauty Products Cheaper?",
     category: "Shopping Guide",
     date: "2026-11-24",
     readTime: "7 min read",
     image: "meesho.jpg",
     excerpt:
-      "The same product can carry four different prices on four different stores. A simple breakdown of what to buy where — coupons, delivery charges, returns and authenticity.",
+      "The same serum can carry four different prices on four stores. What to buy where — coupons, delivery, returns and authenticity, in one simple breakdown.",
     tags: ["flipkart", "myntra", "amazon", "meesho", "shopping guide"],
     body: `
       <p>The biggest question in beauty shopping is simple: <strong>where should I buy this?</strong> Meesho looks cheapest, Flipkart has bank offers, Myntra has the brands and Amazon has the reviews. Each store has a strength.</p>
@@ -475,6 +523,10 @@ export const POSTS = [
       <p>Fake beauty products are a real risk. Always check the <strong>seller rating</strong>, the <strong>brand store tag</strong> and the <strong>return policy</strong>. A deal that is 70% below the market price is a red flag, not a bargain.</p>
       <p>On Amazon, buy from the brand's official store. On Flipkart, look for the Flipkart Assured tag. On Myntra, choose the brand's official listing.</p>
 
+      <h2>When a Sale Actually Helps</h2>
+      <p>Festive sales are worth waiting for on fashion and gifting, less so on daily skincare you have already run out of. If you need a product this week, buy from the trusted seller; if you can wait a month and the difference is meaningful, set a reminder instead of checking the app every day.</p>
+      <p>Two habits save the most money: keep one list of what you actually need, and never start comparing a product you have not shortlisted. Related reading: <a href="blog.html?cat=Shopping%20Guide">more shopping guides on GlowNest</a> and <a href="shop.html">the full budget shop page</a>.</p>
+
       <h2>How Affiliate Links Work Here</h2>
       <p>We join each store's affiliate programme, convert the product link and place it behind a button. Every page carrying those links includes a disclosure. You pay exactly the same price — the commission comes from the store.</p>
       <p>Each store has its own button colour on this site: Meesho rose, Flipkart blue, Myntra pink, Amazon orange and Kindle teal, so you always know where a link goes.</p>
@@ -482,6 +534,7 @@ export const POSTS = [
   },
   {
     slug: "myntra-sale-anarkali-kurta-set",
+    seoTitle: "Myntra Anarkali Kurta Set Under ₹1,000 | GlowNest Beauty",
     title: "Myntra Sale Pick: Anarkali Kurta Set Under ₹1,000 — Is It Worth It?",
     category: "Deals",
     date: "2026-11-25",
@@ -523,18 +576,30 @@ export const POSTS = [
         <p>Anarkali with oxidised jhumkas and one statement ring is enough. A heavy necklace fights with the dupatta — keep it simple and drape the dupatta over one shoulder.</p>
       </div>
 
+      <h2>Fabric and Fit, in Plain Words</h2>
+      <p>Rayon breathes well and is the most common fabric at this price. Cotton silk holds a pleat and looks dressier for an evening function. Anything with a full lining feels warmer — useful in winter, uncomfortable in a crowded hall.</p>
+      <p>For fit, an anarkali should flare from the waist, not the chest. If the bust fits but the waist pulls, size up and let a tailor take in the sides. Check the length too: floor-length pieces need heels, knee-length ones work with flats.</p>
+
+      <h2>What to Wear With It</h2>
+      <p>Oxidised jhumkas, a stack of thin bangles and flat mojaris are enough. Keep the dupatta pinned at the shoulder if you will be moving around, and carry a small potli or sling instead of a heavy handbag.</p>
+
+      <h2>Washing It Without Spoiling the Colour</h2>
+      <p>Wash separately in cold water the first time, dry in shade, and iron on low heat from the inside. Do not tumble dry rayon — it shrinks. Store it folded with the dupatta on top so the embroidery does not catch on a zip.</p>
+      <p>Still deciding between a kurta set and a saree? The <a href="posts/meesho-saree-look-under-700.html">saree look guide</a> compares both for a full day of wearing.</p>
+
       <p>The pick below is the listing with the most detailed photo reviews. Sizes and colours change during a sale, so check the live listing for what is currently available.</p>
     `,
   },
   {
     slug: "liposomal-hair-supplement-thinning-hair",
+    seoTitle: "Liposomal Hair Supplement: Honest Look | GlowNest Beauty",
     title: "Thinning Hair After 35? What I Learned About Liposomal Hair Supplements",
     category: "Hair Care",
     date: "2026-11-25",
     readTime: "4 min read",
     image: "hair-renewal.webp",
     excerpt:
-      "Wider parting, more strands on the pillow, less volume in photos — here is an honest look at what a liposomal hair supplement actually contains, who it suits and who should skip it.",
+      "Wider parting, extra strands on the pillow, less volume in photos — what a liposomal hair supplement actually contains and who it really suits.",
     tags: ["hair thinning", "hair fall", "hair supplement", "liposomal", "hair growth"],
     deal: {
       store: "purality",

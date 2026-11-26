@@ -707,7 +707,9 @@ function postPage(post) {
   const related = POSTS.filter((p) => p.slug !== post.slug)
     .sort((a, b) => (a.category === post.category ? -1 : 0) - (b.category === post.category ? -1 : 0))
     .slice(0, 2);
-  const body = post.body.replaceAll('src="assets/', `src="${base}assets/`);
+  const body = post.body
+    .replaceAll('src="assets/', `src="${base}assets/`)
+    .replace(/href="(?!https?:|mailto:|tel:|#|\/|\.\.\/)([^"]*)"/g, `href="${base}$1"`);
 
   const content = `
 <main class="article-wrap">
@@ -766,7 +768,7 @@ function postPage(post) {
 </section>`;
 
   return head({
-    title: `${post.title} | ${SITE.name}`,
+    title: post.seoTitle || `${post.title} | ${SITE.name}`,
     desc: post.excerpt,
     base,
     canonicalPath: `posts/${post.slug}.html`,
@@ -804,9 +806,23 @@ const write = (file, html) => {
   console.log("✓", file);
 };
 
+/* Short structured-data helper for the utility pages. */
+const pageLd = (type, canonicalPath, name, description) => ({
+  "@context": "https://schema.org",
+  "@type": type,
+  name,
+  url: abs(canonicalPath),
+  description,
+  inLanguage: "en",
+  isPartOf: { "@type": "WebSite", name: SITE.name, url: abs("") },
+  publisher: { "@type": "Organization", name: SITE.name, logo: { "@type": "ImageObject", url: abs("assets/images/logo.svg") } },
+});
+
+const HOME_DESC = "Honest beauty reviews, simple skincare routines and budget finds from Meesho, Flipkart, Myntra, Amazon and Kindle — written in plain English by Ranu Mashram.";
+
 write("index.html", page({
-  title: `${SITE.name} | Beauty, Skincare & Store Finds`,
-  desc: SITE.description,
+  title: `GlowNest Beauty | Honest Skincare, Makeup & Store Finds`,
+  desc: HOME_DESC,
   active: "home",
   body: homeBody,
   canonicalPath: "",
@@ -830,11 +846,49 @@ write("index.html", page({
     },
   ],
 }));
-write("blog.html", page({ title: `Blog | ${SITE.name}`, desc: "All posts on beauty, skincare, makeup and budget store finds — practical and honest.", active: "blog", body: blogBody, canonicalPath: "blog.html" }));
-write("shop.html", page({ title: `Shop Finds | ${SITE.name}`, desc: "Budget beauty and ethnic picks from Meesho, Flipkart, Myntra, Amazon and Kindle — with honest notes.", active: "shop", body: shopBody, canonicalPath: "shop.html" }));
-write("about.html", page({ title: `About | ${SITE.name}`, desc: `Meet ${SITE.owner}, owner and editor of ${SITE.name}, and the idea behind the blog.`, active: "about", body: aboutBody, canonicalPath: "about.html" }));
-write("contact.html", page({ title: `Contact | ${SITE.name}`, desc: "Collaborations, product suggestions or questions — send us a message.", active: "contact", body: contactBody, canonicalPath: "contact.html" }));
-write("affiliate-disclosure.html", page({ title: `Affiliate Disclosure & Privacy | ${SITE.name}`, desc: "How affiliate links work on this site, plus our privacy policy and medical disclaimer.", active: "", body: disclosureBody, canonicalPath: "affiliate-disclosure.html" }));
+write("blog.html", page({
+  title: "Beauty Blog: Skincare, Makeup & Budget Finds | GlowNest",
+  desc: "Every GlowNest post in one place: skincare routines, quick makeup looks, hair care and budget store finds — practical guides you can follow today.",
+  active: "blog",
+  body: blogBody,
+  canonicalPath: "blog.html",
+  jsonld: [pageLd("CollectionPage", "blog.html", "Beauty, Skincare and Shopping Blog", "All GlowNest posts on skincare, makeup, hair care and budget store finds.")],
+}));
+write("shop.html", page({
+  title: "Shop Budget Beauty Finds: Meesho, Myntra & More | GlowNest",
+  desc: "Budget beauty and ethnic picks from Meesho, Flipkart, Myntra, Amazon and Kindle, each with an honest note and a live link to check today's price.",
+  active: "shop",
+  body: shopBody,
+  canonicalPath: "shop.html",
+  jsonld: [pageLd("CollectionPage", "shop.html", "Best Budget Finds From Every Store", "Budget beauty and ethnic picks with honest notes and live store links.")],
+}));
+write("about.html", page({
+  title: `About GlowNest Beauty — ${SITE.owner}, Founder & Editor`,
+  desc: `Meet ${SITE.owner}, owner, founder and editor of ${SITE.name} — the testing process behind every post, our affiliate policy and how to work with us.`,
+  active: "about",
+  body: aboutBody,
+  canonicalPath: "about.html",
+  jsonld: [{
+    ...pageLd("AboutPage", "about.html", `About ${SITE.name}`, `Who writes ${SITE.name} and how the content is made.`),
+    mainEntity: { "@type": "Person", name: SITE.owner, jobTitle: SITE.authorRole, description: SITE.authorBio, url: abs("about.html") },
+  }],
+}));
+write("contact.html", page({
+  title: "Contact GlowNest Beauty: Collabs & Product Enquiries",
+  desc: `Product suggestions, collaboration requests or a question about a post? Email ${SITE.owner} at ${SITE.name} — every message gets a reply within two days.`,
+  active: "contact",
+  body: contactBody,
+  canonicalPath: "contact.html",
+  jsonld: [pageLd("ContactPage", "contact.html", `Contact ${SITE.name}`, "How to reach the editor for questions, collaborations and product suggestions.")],
+}));
+write("affiliate-disclosure.html", page({
+  title: "Affiliate Disclosure & Privacy Policy | GlowNest Beauty",
+  desc: "How affiliate links work on GlowNest Beauty, which stores we partner with, how your data is handled in our privacy policy, and our full medical disclaimer.",
+  active: "",
+  body: disclosureBody,
+  canonicalPath: "affiliate-disclosure.html",
+  jsonld: [pageLd("WebPage", "affiliate-disclosure.html", "Affiliate Disclosure & Privacy", "Affiliate disclosure, privacy policy, copyright and medical disclaimer.")],
+}));
 
 POSTS.forEach((post) => write(path.join(POSTS_DIR, `${post.slug}.html`), postPage(post)));
 

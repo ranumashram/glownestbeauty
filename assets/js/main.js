@@ -189,6 +189,24 @@
     });
   }
 
+  /* ---------- cookie consent ---------- */
+  var cookieBar = $("#cookie-bar") || $(".cookie-bar");
+  if (cookieBar) {
+    var savedChoice = null;
+    try { savedChoice = window.localStorage.getItem("gn-cookie-choice"); } catch (e) {}
+    if (!savedChoice) {
+      cookieBar.hidden = false;
+      document.body.classList.add("has-cookie-bar");
+    }
+    $$("[data-cookie]", cookieBar).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        try { window.localStorage.setItem("gn-cookie-choice", btn.getAttribute("data-cookie")); } catch (e) {}
+        cookieBar.hidden = true;
+        document.body.classList.remove("has-cookie-bar");
+      });
+    });
+  }
+
   /* ---------- year ---------- */
   $$(".js-year").forEach(function (el) { el.textContent = String(new Date().getFullYear()); });
 })();

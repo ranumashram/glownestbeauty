@@ -192,7 +192,7 @@ function footer({ base }) {
         <ul class="footer-links">
           <li><a href="mailto:${SITE.email}">${esc(SITE.email)}</a></li>
           <li><a href="${base}affiliate-disclosure.html">Affiliate Disclosure</a></li>
-          <li><a href="${base}affiliate-disclosure.html#privacy">Privacy Policy</a></li>
+          <li><a href="${base}privacy-policy.html">Privacy Policy</a></li>
         </ul>
         <p style="margin-top:14px;font-size:.82rem">For collaborations and PR, email us — we reply within two days.</p>
       </div>
@@ -203,6 +203,15 @@ function footer({ base }) {
     </div>
   </div>
 </footer>
+<div class="cookie-bar" id="cookie-bar" role="dialog" aria-label="Cookie consent" hidden>
+  <div class="cookie-inner">
+    <p><strong>Cookies on ${esc(SITE.name)}.</strong> We use essential cookies and local storage to keep the site working. If ads or analytics are switched on, Google and its partners may also use cookies. Read the <a href="${base}privacy-policy.html">Privacy Policy</a>.</p>
+    <div class="cookie-actions">
+      <button type="button" class="btn btn-primary btn-sm" data-cookie="accept">Accept</button>
+      <button type="button" class="btn btn-ghost btn-sm" data-cookie="decline">Decline</button>
+    </div>
+  </div>
+</div>
 <button class="to-top" type="button" aria-label="Back to top">${ICON.up}</button>
 <script src="${base}assets/js/main.js"></script>
 </body>
@@ -678,7 +687,7 @@ const disclosureBody = `
       <p>This is a static informational website. We do not ask you to create an account and we never request payment details.</p>
       <ul>
         <li><strong>Personal data:</strong> The contact form opens your email app with a prepared message — nothing is stored on a server. If you email us, that is your choice.</li>
-        <li><strong>Cookies:</strong> This site does not set tracking cookies itself. Affiliate partners such as Amazon may set their own cookies after you click through; their policies apply on their sites.</li>
+        <li><strong>Cookies:</strong> This site does not set tracking cookies itself. Affiliate partners such as Amazon may set their own cookies after you click through; their policies apply on their sites. The full <a href="privacy-policy.html">Privacy Policy</a> covers the cookie banner, advertising cookies and your opt-out choices.</li>
         <li><strong>Analytics:</strong> If analytics are added in future, this page will be updated first.</li>
         <li><strong>Third-party links:</strong> We are not responsible for the privacy practices of external sites.</li>
       </ul>
@@ -694,6 +703,79 @@ const disclosureBody = `
 
       <h2>Contact</h2>
       <p>For questions about this policy, write to <a href="mailto:${SITE.email}">${esc(SITE.email)}</a>.</p>
+    </div>
+  </div>
+</section>`;
+
+/* ------------------------------------------------------------------ privacy policy */
+const privacyBody = `
+<section class="page-head">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Privacy Policy</div>
+    <h1>Privacy Policy</h1>
+    <p>How ${esc(SITE.name)} handles cookies, advertising, affiliate links and anything you choose to send us.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="prose-card">
+      <p style="font-size:.82rem;color:var(--muted);margin-top:0">Last updated: 27 November 2026</p>
+
+      <h2>Who we are</h2>
+      <p>${esc(SITE.name)} is a beauty blog written and edited by <strong>${esc(SITE.owner)}</strong>. You can reach us any time at <a href="mailto:${SITE.email}">${esc(SITE.email)}</a>. This policy explains what happens to your data when you read a page here.</p>
+
+      <h2>What we collect</h2>
+      <p>We do not ask you to create an account and we never ask for payment details. What we may receive is:</p>
+      <ul>
+        <li><strong>Email you send us:</strong> if you write to us, we see your email address and whatever you include in the message. We use it only to reply and to keep track of the conversation.</li>
+        <li><strong>Your cookie choice:</strong> your answer to the cookie banner is saved in your own browser storage, not on our server.</li>
+        <li><strong>Technical data from hosts and ad partners:</strong> like every website, our host may log the request (page, time, browser type) for security and reliability. Advertising partners, if enabled, process data as described below.</li>
+      </ul>
+
+      <h2>Cookies and similar technologies</h2>
+      <p>A cookie is a small file a site stores in your browser. We keep our own use minimal:</p>
+      <ul>
+        <li><strong>Essential:</strong> remembering your cookie choice and basic page behaviour. The site works without these only in a limited way.</li>
+        <li><strong>Affiliate partners:</strong> when you click a product link to Meesho, Flipkart, Myntra, Amazon or Kindle, that store or its affiliate network may set its own cookie to credit the sale. Those cookies are governed by that company's policy, not ours.</li>
+        <li><strong>Advertising:</strong> covered in the next section.</li>
+      </ul>
+
+      <h2>Advertising and Google AdSense</h2>
+      <p>This site is being prepared to display advertising through Google AdSense. Once ads are live, the following applies:</p>
+      <ul>
+        <li>Google, as a third-party vendor, uses cookies to serve ads on this site.</li>
+        <li>Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and other sites on the internet.</li>
+        <li>Third-party vendors and ad networks may also use cookies to serve ads based on your prior visits to this or other websites.</li>
+        <li>These cookies may include the DoubleClick cookie, used for interest-based advertising.</li>
+      </ul>
+      <p>We do not control those cookies and we never receive your personal data from Google. If you are in the EEA, the UK or Switzerland, the banner asks for your choice before any non-essential cookie is used, and personalised ads depend on that choice.</p>
+
+      <h2>Your advertising choices</h2>
+      <p>You can limit or switch off personalised advertising at any time:</p>
+      <ul>
+        <li><strong>Google Ads Settings:</strong> <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a> — opt out of personalised Google ads.</li>
+        <li><strong>Industry opt-out:</strong> <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info/choices</a> and, in Europe, <a href="https://www.youronlinechoices.eu" target="_blank" rel="noopener">youronlinechoices.eu</a>.</li>
+        <li><strong>Your browser:</strong> every major browser lets you block or delete cookies; blocking all cookies may affect how some pages behave.</li>
+      </ul>
+
+      <h2>Analytics</h2>
+      <p>We do not currently run an analytics service. If one is added, this page will be updated first and the banner will ask for your consent where the law requires it.</p>
+
+      <h2>Affiliate links</h2>
+      <p>Some links earn a small commission at no extra cost to you. Every affiliate button carries <code>rel="nofollow sponsored noopener"</code>, and the full arrangement is described on the <a href="affiliate-disclosure.html">Affiliate Disclosure</a> page. We never publish prices, ratings or badges that we cannot verify.</p>
+
+      <h2>Your rights</h2>
+      <p>You can ask us what personal data we hold about you, ask for a copy, ask for a correction or ask us to delete it. Email <a href="mailto:${SITE.email}">${esc(SITE.email)}</a> and we will respond. We keep emails only while the conversation is useful and never sell data to anyone.</p>
+
+      <h2>Children</h2>
+      <p>This site is written for an adult audience and is not directed at children under 13. We do not knowingly collect data from children.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If the site adds a new tool, ad network or analytics service, this page is updated on the same day and the date at the top changes. Continuing to use the site after an update means you accept the revised policy.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about privacy, cookies or advertising: <a href="mailto:${SITE.email}">${esc(SITE.email)}</a>. Owner and editor: <strong>${esc(SITE.owner)}</strong>.</p>
     </div>
   </div>
 </section>`;
@@ -913,6 +995,15 @@ write("affiliate-disclosure.html", page({
   jsonld: [pageLd("WebPage", "affiliate-disclosure.html", "Affiliate Disclosure & Privacy", "Affiliate disclosure, privacy policy, copyright and medical disclaimer.")],
 }));
 
+write("privacy-policy.html", page({
+  title: "Privacy Policy: Cookies & Ads | GlowNest Beauty",
+  desc: "How GlowNest Beauty uses cookies, how Google AdSense advertising cookies work once ads are live, how to opt out of personalised ads, and how to reach us.",
+  active: "",
+  body: privacyBody,
+  canonicalPath: "privacy-policy.html",
+  jsonld: [pageLd("WebPage", "privacy-policy.html", "Privacy Policy", "Cookies, Google AdSense advertising cookies, opt-out choices and data rights on GlowNest Beauty.")],
+}));
+
 POSTS.forEach((post) => write(path.join(POSTS_DIR, `${post.slug}.html`), postPage(post)));
 
 /* ------------------------------------------------------------------ sitemap + robots */
@@ -923,6 +1014,7 @@ const sitemapPages = [
   { loc: "about.html", changefreq: "monthly", priority: "0.6" },
   { loc: "contact.html", changefreq: "yearly", priority: "0.5" },
   { loc: "affiliate-disclosure.html", changefreq: "yearly", priority: "0.3" },
+  { loc: "privacy-policy.html", changefreq: "yearly", priority: "0.3" },
 ];
 const sitemap =
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +

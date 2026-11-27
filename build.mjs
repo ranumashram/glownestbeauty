@@ -96,8 +96,8 @@ function head({ title, desc, base, canonicalPath = "", type = "website", image =
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${base}assets/css/style.css">
-<link rel="icon" type="image/webp" href="${base}assets/images/glownest-logo.webp">
-<link rel="apple-touch-icon" href="${base}assets/images/glownest-logo.webp">
+<link rel="icon" type="image/png" sizes="256x256" href="${base}assets/images/glownest-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="${base}assets/images/glownest-icon-180.png">
 ${jsonld.map(jsonldTag).join("\n")}
 </head>
 <body>`;
@@ -118,7 +118,7 @@ function header({ base, active }) {
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="${base}index.html" aria-label="${esc(SITE.name)} home">
-      <img class="brand-mark" src="${base}assets/images/glownest-logo.webp" alt="" width="46" height="46" decoding="async">
+      <img class="brand-mark" src="${base}assets/images/glownest-icon.png" alt="" width="46" height="46" decoding="async">
       <span class="brand-text">
         <span class="brand-name">${esc(SITE.name)}</span>
         <span class="brand-tag">Beauty · Skincare · Finds</span>
@@ -161,7 +161,7 @@ function footer({ base }) {
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="brand" href="${base}index.html">
-          <img class="brand-mark" src="${base}assets/images/glownest-logo.webp" alt="" width="46" height="46" loading="lazy" decoding="async">
+          <img class="brand-mark" src="${base}assets/images/glownest-icon.png" alt="" width="46" height="46" loading="lazy" decoding="async">
           <span class="brand-text">
             <span class="brand-name">${esc(SITE.name)}</span>
             <span class="brand-tag">Beauty · Skincare · Finds</span>
@@ -530,6 +530,14 @@ const aboutBody = `
     <div class="breadcrumb"><a href="index.html">Home</a> / About</div>
     <h1>About ${esc(SITE.name)}</h1>
     <p>Beauty does not have to be expensive. This is where simple, honest and budget-friendly beauty advice lives.</p>
+  </div>
+</section>
+
+<section class="brand-showcase">
+  <div class="container">
+    <figure class="brand-figure">
+      <img src="assets/images/glownest-logo.webp" alt="GlowNest Beauty logo — a crowned woman's profile beside a pink rose, with the words GlowNest Beauty and the tagline Glow Naturally, Feel Beautiful" width="1254" height="1254" loading="lazy" decoding="async">
+    </figure>
   </div>
 </section>
 

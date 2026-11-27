@@ -68,7 +68,7 @@ const NAV = [
   { href: "contact.html", label: "Contact", key: "contact" },
 ];
 
-function head({ title, desc, base, canonicalPath = "", type = "website", image = "assets/images/logo.svg", jsonld = [] }) {
+function head({ title, desc, base, canonicalPath = "", type = "website", image = "assets/images/glownest-logo.webp", jsonld = [] }) {
   const canonical = abs(canonicalPath);
   const shareImage = /^https?:/.test(image) ? image : abs(image);
   return `<!DOCTYPE html>
@@ -96,7 +96,8 @@ function head({ title, desc, base, canonicalPath = "", type = "website", image =
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${base}assets/css/style.css">
-<link rel="icon" type="image/svg+xml" href="${base}assets/images/logo-mark.svg">
+<link rel="icon" type="image/webp" href="${base}assets/images/glownest-logo.webp">
+<link rel="apple-touch-icon" href="${base}assets/images/glownest-logo.webp">
 ${jsonld.map(jsonldTag).join("\n")}
 </head>
 <body>`;
@@ -117,7 +118,7 @@ function header({ base, active }) {
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="${base}index.html" aria-label="${esc(SITE.name)} home">
-      <img class="brand-mark" src="${base}assets/images/logo-mark.svg" alt="" width="42" height="42" decoding="async">
+      <img class="brand-mark" src="${base}assets/images/glownest-logo.webp" alt="" width="46" height="46" decoding="async">
       <span class="brand-text">
         <span class="brand-name">${esc(SITE.name)}</span>
         <span class="brand-tag">Beauty · Skincare · Finds</span>
@@ -160,7 +161,7 @@ function footer({ base }) {
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="brand" href="${base}index.html">
-          <img class="brand-mark" src="${base}assets/images/logo-mark.svg" alt="" width="42" height="42" loading="lazy" decoding="async">
+          <img class="brand-mark" src="${base}assets/images/glownest-logo.webp" alt="" width="46" height="46" loading="lazy" decoding="async">
           <span class="brand-text">
             <span class="brand-name">${esc(SITE.name)}</span>
             <span class="brand-tag">Beauty · Skincare · Finds</span>
@@ -793,7 +794,7 @@ function postPage(post) {
       publisher: {
         "@type": "Organization",
         name: SITE.name,
-        logo: { "@type": "ImageObject", url: abs("assets/images/logo.svg") },
+        logo: { "@type": "ImageObject", url: abs("assets/images/glownest-logo.webp") },
         sameAs: Object.values(SITE.socials),
       },
       mainEntityOfPage: { "@type": "WebPage", "@id": abs(`posts/${post.slug}.html`) },
@@ -822,7 +823,7 @@ const pageLd = (type, canonicalPath, name, description) => ({
   publisher: {
     "@type": "Organization",
     name: SITE.name,
-    logo: { "@type": "ImageObject", url: abs("assets/images/logo.svg") },
+    logo: { "@type": "ImageObject", url: abs("assets/images/glownest-logo.webp") },
     sameAs: Object.values(SITE.socials),
   },
 });
@@ -846,7 +847,7 @@ write("index.html", page({
       publisher: {
         "@type": "Organization",
         name: SITE.name,
-        logo: { "@type": "ImageObject", url: abs("assets/images/logo.svg") },
+        logo: { "@type": "ImageObject", url: abs("assets/images/glownest-logo.webp") },
         sameAs: Object.values(SITE.socials),
       },
     },

@@ -266,7 +266,7 @@ function sidebar(base, { popular = sorted.slice(0, 5), pick = PRODUCTS[0] } = {}
   const pickStore = SITE.stores[pick.store] || SITE.stores.meesho;
   return `<aside class="sidebar">
     <div class="widget author-card">
-      <img src="${base}assets/images/author.jpg" alt="${esc(SITE.author)}">
+      <img src="${base}assets/images/author.svg" alt="${esc(SITE.author)}">
       <h4>${esc(SITE.author)}</h4>
       <div class="role">${esc(SITE.authorRole)}</div>
       <p>${esc(SITE.authorBio)}</p>
@@ -722,7 +722,7 @@ function postPage(post) {
       <span class="chip">${esc(post.category)}</span>
       <h1>${esc(post.title)}</h1>
       <div class="article-meta">
-        <img src="${base}assets/images/author.jpg" alt="${esc(SITE.author)}">
+        <img src="${base}assets/images/author.svg" alt="${esc(SITE.author)}">
         <span>${esc(SITE.author)}</span>
         <span class="sep">·</span>
         <span>${fmtDate(post.date)}</span>
@@ -747,7 +747,7 @@ function postPage(post) {
         <a href="#" class="js-share" data-net="copy" aria-label="Copy link">${ICON.copy}</a>
       </div>
       <div class="author-box">
-        <img src="${base}assets/images/author.jpg" alt="${esc(SITE.author)}">
+        <img src="${base}assets/images/author.svg" alt="${esc(SITE.author)}">
         <div>
           <h4>${esc(SITE.author)}</h4>
           <p>${esc(SITE.authorBio)}</p>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Ranu Mashram">
+  <title>Ranu Mashram</title>
+  <defs>
+    <linearGradient id="roseGrad" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#d9738a"/>
+      <stop offset="0.55" stop-color="#c2546b"/>
+      <stop offset="1" stop-color="#9e3d52"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.25" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="url(#roseGrad)"/>
+  <circle cx="100" cy="100" r="100" fill="url(#glow)"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#fffaf7" stroke-opacity="0.5" stroke-width="1.6"/>
+  <text x="100" y="101" text-anchor="middle" dominant-baseline="central" font-family="Georgia, 'Times New Roman', serif" font-size="72" letter-spacing="1" fill="#fffaf7">RM</text>
+  <circle cx="100" cy="150" r="2" fill="#fffaf7" fill-opacity="0.75"/>
+  <circle cx="88" cy="150" r="1.4" fill="#fffaf7" fill-opacity="0.45"/>
+  <circle cx="112" cy="150" r="1.4" fill="#fffaf7" fill-opacity="0.45"/>
+</svg>

@@ -55,7 +55,6 @@ const ICON = {
 const socialIcons = (base, cls = "social-row") => `
   <div class="${cls}">
     <a href="${SITE.socials.instagram}" target="_blank" rel="noopener" aria-label="Instagram">${ICON.instagram}</a>
-    <a href="${SITE.socials.pinterest}" target="_blank" rel="noopener" aria-label="Pinterest">${ICON.pinterest}</a>
     <a href="${SITE.socials.youtube}" target="_blank" rel="noopener" aria-label="YouTube">${ICON.youtube}</a>
     <a href="${SITE.socials.facebook}" target="_blank" rel="noopener" aria-label="Facebook">${ICON.facebook}</a>
   </div>`;
@@ -109,7 +108,7 @@ function header({ base, active }) {
     <p>✦ Honest beauty reviews and budget finds from five stores</p>
     <div class="topbar-links">
       <a href="${SITE.socials.instagram}" target="_blank" rel="noopener">Instagram</a>
-      <a href="${SITE.socials.pinterest}" target="_blank" rel="noopener">Pinterest</a>
+      <a href="${SITE.socials.facebook}" target="_blank" rel="noopener">Facebook</a>
       <a href="${base}contact.html">Work with us</a>
     </div>
   </div>
@@ -307,7 +306,7 @@ function sidebar(base, { popular = sorted.slice(0, 5), pick = PRODUCTS[0] } = {}
       <p>New posts, deals and honest reviews first on Instagram. Send product suggestions by DM.</p>
       <div class="signup-row">
         <a class="btn btn-primary btn-block" href="${SITE.socials.instagram}" target="_blank" rel="noopener">Follow on Instagram</a>
-        <a class="btn btn-ghost btn-block" href="${SITE.socials.pinterest}" target="_blank" rel="noopener">Pinterest Boards</a>
+        <a class="btn btn-ghost btn-block" href="${SITE.socials.youtube}" target="_blank" rel="noopener">Watch on YouTube</a>
       </div>
     </div>
   </aside>`;
@@ -607,8 +606,12 @@ const contactBody = `
         <div><strong>Instagram DM</strong><a href="${SITE.socials.instagram}" target="_blank" rel="noopener">Message us for business</a></div>
       </div>
       <div class="contact-item">
-        <span class="dot">📌</span>
-        <div><strong>Pinterest</strong><a href="${SITE.socials.pinterest}" target="_blank" rel="noopener">Browse our boards</a></div>
+        <span class="dot">▶️</span>
+        <div><strong>YouTube</strong><a href="${SITE.socials.youtube}" target="_blank" rel="noopener">Watch our beauty videos</a></div>
+      </div>
+      <div class="contact-item">
+        <span class="dot">👍</span>
+        <div><strong>Facebook</strong><a href="${SITE.socials.facebook}" target="_blank" rel="noopener">Follow the page</a></div>
       </div>
       <div class="contact-item">
         <span class="dot">🤝</span>
@@ -791,6 +794,7 @@ function postPage(post) {
         "@type": "Organization",
         name: SITE.name,
         logo: { "@type": "ImageObject", url: abs("assets/images/logo.svg") },
+        sameAs: Object.values(SITE.socials),
       },
       mainEntityOfPage: { "@type": "WebPage", "@id": abs(`posts/${post.slug}.html`) },
     }],
@@ -815,7 +819,12 @@ const pageLd = (type, canonicalPath, name, description) => ({
   description,
   inLanguage: "en",
   isPartOf: { "@type": "WebSite", name: SITE.name, url: abs("") },
-  publisher: { "@type": "Organization", name: SITE.name, logo: { "@type": "ImageObject", url: abs("assets/images/logo.svg") } },
+  publisher: {
+    "@type": "Organization",
+    name: SITE.name,
+    logo: { "@type": "ImageObject", url: abs("assets/images/logo.svg") },
+    sameAs: Object.values(SITE.socials),
+  },
 });
 
 const HOME_DESC = "Honest beauty reviews, simple skincare routines and budget finds from Meesho, Flipkart, Myntra, Amazon and Kindle — written in plain English by Ranu Mashram.";
@@ -834,7 +843,12 @@ write("index.html", page({
       url: abs(""),
       description: SITE.description,
       inLanguage: "en",
-      publisher: { "@type": "Organization", name: SITE.name, logo: { "@type": "ImageObject", url: abs("assets/images/logo.svg") } },
+      publisher: {
+        "@type": "Organization",
+        name: SITE.name,
+        logo: { "@type": "ImageObject", url: abs("assets/images/logo.svg") },
+        sameAs: Object.values(SITE.socials),
+      },
     },
     {
       "@context": "https://schema.org",

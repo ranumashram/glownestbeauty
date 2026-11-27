@@ -13,10 +13,9 @@ export const SITE = {
   authorBio:
     "I'm Ranu Mashram, the founder and editor of GlowNest Beauty. I've been testing beauty products for six years and only share what actually works — hunting for budget finds on Meesho, Flipkart and Myntra is my favourite hobby.",
   socials: {
-    instagram: "https://www.instagram.com/",
-    pinterest: "https://www.pinterest.com/",
-    youtube: "https://www.youtube.com/",
-    facebook: "https://www.facebook.com/",
+    instagram: "https://www.instagram.com/ranu.mashram/",
+    facebook: "https://www.facebook.com/Glownestbeauty.online/",
+    youtube: "https://www.youtube.com/@Glownest_beauty",
   },
   // Affiliate stores. To add a store, add an entry here and a .store-<key> colour in style.css.
   stores: {

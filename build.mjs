@@ -193,6 +193,7 @@ function footer({ base }) {
           <li><a href="mailto:${SITE.email}">${esc(SITE.email)}</a></li>
           <li><a href="${base}affiliate-disclosure.html">Affiliate Disclosure</a></li>
           <li><a href="${base}privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="${base}privacy-policy.html#cookies" class="js-cookie-settings">Cookie settings</a></li>
         </ul>
         <p style="margin-top:14px;font-size:.82rem">For collaborations and PR, email us — we reply within two days.</p>
       </div>
@@ -205,7 +206,7 @@ function footer({ base }) {
 </footer>
 <div class="cookie-bar" id="cookie-bar" role="dialog" aria-label="Cookie consent" hidden>
   <div class="cookie-inner">
-    <p><strong>Cookies on ${esc(SITE.name)}.</strong> We use essential cookies and local storage to keep the site working. If ads or analytics are switched on, Google and its partners may also use cookies. Read the <a href="${base}privacy-policy.html">Privacy Policy</a>.</p>
+    <p><strong>Cookies on ${esc(SITE.name)}.</strong> We use essential cookies and local storage to keep the site working. If ads or analytics are switched on, Google and its partners may also use cookies. Read the <a href="${base}privacy-policy.html">Privacy Policy</a>. You can change your choice later from <a href="${base}privacy-policy.html#cookies" class="js-cookie-settings">Cookie settings</a>.</p>
     <div class="cookie-actions">
       <button type="button" class="btn btn-primary btn-sm" data-cookie="accept">Accept</button>
       <button type="button" class="btn btn-ghost btn-sm" data-cookie="decline">Decline</button>
@@ -669,7 +670,7 @@ const disclosureBody = `
 <section class="page-head">
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a> / Affiliate Disclosure</div>
-    <h1>Affiliate Disclosure &amp; Privacy</h1>
+    <h1>Affiliate Disclosure</h1>
     <p>Transparency is the foundation of this site. Here is exactly how we earn and how your data is handled.</p>
   </div>
 </section>
@@ -683,14 +684,8 @@ const disclosureBody = `
       <p>We deliberately do not publish prices, star ratings, review counts or badges such as "Amazon's Choice" on this site. Those details change daily and vary by account and region, so every product card links to the live listing instead.</p>
       <p>Affiliate links carry the <code>rel="sponsored nofollow"</code> attribute, as search engines expect.</p>
 
-      <h2 id="privacy">Privacy Policy</h2>
-      <p>This is a static informational website. We do not ask you to create an account and we never request payment details.</p>
-      <ul>
-        <li><strong>Personal data:</strong> The contact form opens your email app with a prepared message — nothing is stored on a server. If you email us, that is your choice.</li>
-        <li><strong>Cookies:</strong> This site does not set tracking cookies itself. Affiliate partners such as Amazon may set their own cookies after you click through; their policies apply on their sites. The full <a href="privacy-policy.html">Privacy Policy</a> covers the cookie banner, advertising cookies and your opt-out choices.</li>
-        <li><strong>Analytics:</strong> If analytics are added in future, this page will be updated first.</li>
-        <li><strong>Third-party links:</strong> We are not responsible for the privacy practices of external sites.</li>
-      </ul>
+      <h2 id="privacy">Privacy</h2>
+      <p>Cookies, advertising, analytics and your data rights are explained in full on our <a href="privacy-policy.html">Privacy Policy</a> page. You can change or withdraw your cookie choice at any time with the Cookie settings link in the footer.</p>
 
       <h2>Content &amp; Copyright</h2>
       <p>All text on this site is original. Images are illustrative. Please do not republish content without permission. Short quotes are welcome with a link back to the source.</p>
@@ -733,8 +728,8 @@ const privacyBody = `
         <li><strong>Technical data from hosts and ad partners:</strong> like every website, our host may log the request (page, time, browser type) for security and reliability. Advertising partners, if enabled, process data as described below.</li>
       </ul>
 
-      <h2>Cookies and similar technologies</h2>
-      <p>A cookie is a small file a site stores in your browser. We keep our own use minimal:</p>
+      <h2 id="cookies">Cookies and similar technologies</h2>
+      <p>A cookie is a small file a site stores in your browser. We keep our own use minimal. You can change or withdraw your cookie choice at any time with the Cookie settings link in the footer; the banner will ask again.</p>
       <ul>
         <li><strong>Essential:</strong> remembering your cookie choice and basic page behaviour. The site works without these only in a limited way.</li>
         <li><strong>Affiliate partners:</strong> when you click a product link to Meesho, Flipkart, Myntra, Amazon or Kindle, that store or its affiliate network may set its own cookie to credit the sale. Those cookies are governed by that company's policy, not ours.</li>
@@ -987,12 +982,12 @@ write("contact.html", page({
   jsonld: [pageLd("ContactPage", "contact.html", `Contact ${SITE.name}`, "How to reach the editor for questions, collaborations and product suggestions.")],
 }));
 write("affiliate-disclosure.html", page({
-  title: "Affiliate Disclosure & Privacy Policy | GlowNest Beauty",
-  desc: "How affiliate links work on GlowNest Beauty, which stores we partner with, how your data is handled in our privacy policy, and our full medical disclaimer.",
+  title: "Affiliate Disclosure & Disclaimer | GlowNest Beauty",
+  desc: "How affiliate links work on GlowNest Beauty, which stores we partner with, our editorial promise, and the full medical and copyright disclaimer.",
   active: "",
   body: disclosureBody,
   canonicalPath: "affiliate-disclosure.html",
-  jsonld: [pageLd("WebPage", "affiliate-disclosure.html", "Affiliate Disclosure & Privacy", "Affiliate disclosure, privacy policy, copyright and medical disclaimer.")],
+  jsonld: [pageLd("WebPage", "affiliate-disclosure.html", "Affiliate Disclosure", "Affiliate disclosure, editorial policy, copyright and medical disclaimer.")],
 }));
 
 write("privacy-policy.html", page({

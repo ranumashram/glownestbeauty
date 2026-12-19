@@ -205,6 +205,14 @@
         document.body.classList.remove("has-cookie-bar");
       });
     });
+    $$(".js-cookie-settings").forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        try { window.localStorage.removeItem("gn-cookie-choice"); } catch (e) {}
+        cookieBar.hidden = false;
+        document.body.classList.add("has-cookie-bar");
+      });
+    });
   }
 
   /* ---------- year ---------- */

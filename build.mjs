@@ -799,6 +799,7 @@ function postPage(post) {
   const body = post.body
     .replaceAll('src="assets/', `src="${base}assets/`)
     .replace(/href="(?!https?:|mailto:|tel:|#|\/|\.\.\/)([^"]*)"/g, `href="${base}$1"`);
+  const hasAffiliate = Boolean(post.deal) || /class="affiliate-box"/.test(post.body);
 
   const content = `
 <main class="article-wrap">
@@ -819,6 +820,7 @@ function postPage(post) {
         <img src="${base}assets/images/${post.image}" alt="${esc(post.title)}">
       </div>
       ${post.deal ? dealBox(post.deal, base) : ""}
+      ${hasAffiliate ? `<p class="post-disclosure">This post contains affiliate links — we may earn a small commission at no extra cost to you. <a href="${base}affiliate-disclosure.html">How affiliate links work</a>.</p>` : ""}
       <div class="article-body">
         ${body}
       </div>

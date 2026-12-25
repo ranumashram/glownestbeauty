@@ -55,8 +55,9 @@ export const POSTS = [
       <p><strong>3. Rubbing your face with a towel.</strong> It spreads bacteria. Pat dry with a clean cotton towel instead.</p>
 
       <h2>One Small Reminder</h2>
-      <p>Every skin is different. Patch test any new product on your jawline first and wait 24 hours. If you feel burning, see red bumps or itching, stop using it immediately.</p>
+      <p>Every skin is different. Patch test any new product on your jawline first and wait 24 hours. If you feel burning, see red bumps or itching, stop using it immediately. If acne or redness continues after two weeks, see a dermatologist — this is general care advice, not a medical opinion.</p>
       <p>Consistency matters more than the price tag. Follow a simple routine for two weeks and you will see the difference yourself.</p>
+      <p>Next, read the <a href="posts/meesho-face-serum-under-300.html">guide to buying a face serum under ₹300</a> and the <a href="posts/glow-ke-gharelu-upay.html">home remedies for glowing skin</a>, or browse <a href="shop.html?store=meesho">budget skincare picks in the shop</a>.</p>
 
       <div class="affiliate-box">
         <img src="assets/images/product-serum.jpg" alt="Vitamin C face serum bottle" loading="lazy">
@@ -69,7 +70,7 @@ export const POSTS = [
         </div>
       </div>
 
-      <p>What does your monsoon routine look like? Tell us which product works best for you — <a href="contact.html">send us a message</a> and we may include it in the next post.</p>
+      <p>Your turn: <a href="contact.html">send us a message</a> with your favourite monsoon product.</p>
     `,
   },
   {
@@ -106,7 +107,7 @@ export const POSTS = [
 
       <div class="callout">
         <strong>Patch test, properly</strong>
-        <p>Apply two drops behind your ear or on your jawline and wait 24 hours. Burning, red bumps or itching means stop. Never skip this step.</p>
+        <p>Apply two drops behind your ear or on your jawline and wait 24 hours. Burning, red bumps or itching means stop. If the reaction does not settle in two days, see a dermatologist. Never skip this step.</p>
       </div>
 
       <h2>Checklist Before You Order</h2>
@@ -134,7 +135,7 @@ export const POSTS = [
 
       <h2>Storing It Right</h2>
       <p>Half the serums people abandon were simply stored badly. Keep the bottle away from the bathroom mirror's heat and direct sunlight, close the cap tightly, and use it within the period printed on the pack. A serum that has changed colour or smells different belongs in the bin, not on your face.</p>
-      <p>Want a routine to slot it into? Start with the <a href="posts/monsoon-skincare-routine.html">monsoon skincare routine</a>, then browse <a href="shop.html?store=meesho">all Meesho beauty picks</a> when you are ready for the next step.</p>
+      <p>Want a routine to slot it into? Start with the <a href="posts/monsoon-skincare-routine.html">monsoon skincare routine</a>, then browse <a href="shop.html?store=meesho">all Meesho beauty picks</a> when you are ready for the next step. For dullness between buys, try these <a href="posts/glow-ke-gharelu-upay.html">home remedies for glowing skin</a>.</p>
 
       <p>Remember: a serum is not magic. It takes six to eight weeks of regular use to see a change, and switching products every two weeks is the most common reason people see no results.</p>
     `,
@@ -205,6 +206,7 @@ export const POSTS = [
         <p>Skip the mascara and spend those seconds on concealer and lip tint. Base and lips decide how awake you look in classroom light — the lashes can wait for the weekend.</p>
       </div>
 
+      <p>For a function, the <a href="posts/meesho-saree-look-under-700.html">function-ready saree look under ₹700</a> uses the same base steps. If any product causes itching or redness around the eyes, stop using it and see a doctor.</p>
       <p>Makeup is supposed to make you feel comfortable, not perfect. Whatever look makes you feel confident is the right one.</p>
     `,
   },
@@ -264,6 +266,9 @@ export const POSTS = [
       <p>The scalp decides most of the result, and it needs very little: a two-minute massage with your fingertips (not nails) before oiling, a clean comb, and a washed pillow cover every week. If the scalp itches, flakes or feels sore, treat that first — no serum fixes an inflamed scalp.</p>
       <p>Small habits matter too: tight ponytails pulled at the same spot, blow-drying wet roots on high heat, and brushing from the top down instead of from the ends up. Each one adds breakage that looks like hair fall.</p>
       <p>If thinning is the main worry, read the <a href="posts/liposomal-hair-supplement-thinning-hair.html">honest look at hair supplements</a>, and pick up the basics from <a href="shop.html?store=meesho">Meesho hair care finds</a>.</p>
+
+      <h2>Food Helps More Than Another Bottle</h2>
+      <p>Hair is mostly protein, so keep eggs, dal, paneer and leafy greens on the plate. Do not skip meals to lose weight — crash diets show on hair first. Water and seven hours of sleep cost nothing and help just as much.</p>
 
       <div class="affiliate-box">
         <img src="assets/images/haircare.jpg" alt="Hair oil and wooden comb" loading="lazy">
@@ -333,7 +338,7 @@ export const POSTS = [
 
       <h2>What to Do the Morning After</h2>
       <p>If your skin feels tight or looks red the next day, skip the remedy for a week and go back to a plain cleanser and moisturiser. Kitchen ingredients are gentle, not risk-free — a patch test on the jawline still matters.</p>
-      <p>For the store-bought basics that pair with these remedies, see the <a href="posts/monsoon-skincare-routine.html">monsoon skincare routine</a> and the <a href="shop.html">budget shop page</a>.</p>
+      <p>For the store-bought basics that pair with these remedies, see the <a href="posts/monsoon-skincare-routine.html">monsoon skincare routine</a> and the <a href="shop.html">budget shop page</a>. Buying a serum? Use the <a href="posts/meesho-face-serum-under-300.html">face serum checklist under ₹300</a>.</p>
 
       <p>Home remedies are good support, but for acne, pigmentation or eczema, a dermatologist comes first. Kitchen ingredients are not a replacement for a doctor.</p>
     `,
@@ -401,6 +406,7 @@ export const POSTS = [
       <h2>Packing and Repeat Wear</h2>
       <p>Georgette and chiffon crease in a bag. Roll the saree instead of folding it, keep the pleats pinned, and hang it out for an hour before wearing. After the function, dry-clean or hand wash in cold water depending on the fabric, and never wring it.</p>
       <p>One saree, two looks: change the blouse colour and jewellery for the next function and it reads as a new outfit. More styling ideas sit in the <a href="blog.html?cat=Meesho%20Finds">Meesho finds section</a>.</p>
+      <p>Comparing a saree with a kurta set? The <a href="posts/myntra-sale-anarkali-kurta-set.html">Anarkali set under ₹1,000</a> guide covers both, and the <a href="posts/flipkart-myntra-amazon-meesho-kahan-se-sasta.html">four-store comparison</a> shows where the budget goes further.</p>
 
       <p>An elegant look comes from fit and styling, not from an expensive label. With a little planning, a small budget is enough.</p>
     `,
@@ -471,6 +477,9 @@ export const POSTS = [
         <li>Quitting after three posts.</li>
       </ul>
 
+      <h2>Learn from Live Examples</h2>
+      <p>Every post here follows the same pattern: a how-to like the <a href="posts/monsoon-skincare-routine.html">monsoon skincare routine</a>, a buying guide like the <a href="posts/meesho-face-serum-under-300.html">₹300 face serum checklist</a>, and a <a href="posts/flipkart-myntra-amazon-meesho-kahan-se-sasta.html">store comparison</a> that mentions four programmes in one honest post.</p>
+
       <p>Start today. One post, one product, one honest review — that is the whole beginning.</p>
     `,
   },
@@ -512,7 +521,7 @@ export const POSTS = [
 
       <h2>Quick "Buy It Here" List</h2>
       <ul>
-        <li><strong>Serum, sunscreen, cleanser:</strong> Amazon or Flipkart (branded, with reviews)</li>
+        <li><strong>Serum, sunscreen, cleanser:</strong> Amazon or Flipkart (branded, with reviews) — our <a href="posts/meesho-face-serum-under-300.html">serum label checklist</a> works on any store</li>
         <li><strong>Makeup tools and accessories:</strong> Meesho (best value)</li>
         <li><strong>Kurta sets, sarees, footwear:</strong> Myntra (better fit and returns)</li>
         <li><strong>Ethnic jewellery and dupattas:</strong> Meesho</li>
@@ -587,7 +596,7 @@ export const POSTS = [
       <p>Wash separately in cold water the first time, dry in shade, and iron on low heat from the inside. Do not tumble dry rayon — it shrinks. Store it folded with the dupatta on top so the embroidery does not catch on a zip.</p>
       <p>Still deciding between a kurta set and a saree? The <a href="posts/meesho-saree-look-under-700.html">saree look guide</a> compares both for a full day of wearing.</p>
 
-      <p>The pick below is the listing with the most detailed photo reviews. Sizes and colours change during a sale, so check the live listing for what is currently available.</p>
+      <p>The pick below is the listing with the most detailed photo reviews. Sizes and colours change during a sale, so check the live listing for what is currently available. Want to compare first? See the <a href="posts/flipkart-myntra-amazon-meesho-kahan-se-sasta.html">four-store comparison</a> and <a href="shop.html?store=myntra">all Myntra picks in the shop</a>.</p>
     `,
   },
   {
@@ -613,7 +622,7 @@ export const POSTS = [
       <p>I went through the official page for <strong>Purality Health Liposomal Hair Renewal</strong> so you do not have to decode the marketing alone. Here is what is inside, what the brand actually claims, and who should skip it.</p>
 
       <h2>What the product actually is</h2>
-      <p>It is a <strong>liquid dietary supplement</strong>, not a serum or a shampoo — a 60ml pump bottle taken once a day, so it works from the inside rather than sitting on the scalp. The headline ingredient is <strong>AnaGain™ Nu</strong>, a Swiss pea-sprout extract with nine global patents and more than 35 industry awards.</p>
+      <p>It is a <strong>liquid dietary supplement</strong>, not a medicine, serum or shampoo — a 60ml pump bottle taken once a day, so it works from the inside rather than sitting on the scalp. The headline ingredient is <strong>AnaGain™ Nu</strong>, a Swiss pea-sprout extract with nine global patents and more than 35 industry awards.</p>
       <p>The brand cites research showing a <strong>78% increase in hair growth over eight weeks</strong>. That is their figure, from the study they reference — not an independent test run by this blog, and not a promise for your hair.</p>
 
       <h2>Why the word “liposomal” matters</h2>
@@ -630,10 +639,10 @@ export const POSTS = [
       <p>If you are pregnant or breastfeeding, taking medication, or losing hair in sudden patches, speak to a dermatologist first. A supplement cannot fix thyroid problems, low iron or hormonal hair loss — a simple blood test can tell you far more than another bottle. And if you expect a change in two weeks, you will be disappointed: hair grows slowly, so give any supplement <strong>eight to twelve weeks</strong> before judging it.</p>
 
       <h2>How to use it honestly</h2>
-      <p>Take the dose printed on the label at the same time each day, and do not double up to catch up. Keep the bottle cool and dry. Photograph your partline on day one and again after eight weeks — memory is a poor judge of hair density. Pair it with gentle cleansing, no tight hairstyles, and enough protein in your meals.</p>
+      <p>Take the dose printed on the label at the same time each day, and do not double up to catch up. Keep the bottle cool and dry. Photograph your partline on day one and again after eight weeks — memory is a poor judge of hair density. Pair it with the <a href="posts/budget-hair-care-routine.html">₹500 monsoon hair care plan</a>: gentle cleansing, no tight hairstyles, and enough protein in your meals.</p>
 
       <h2>Before you click buy</h2>
-      <p>Read the ingredient list for allergens, confirm the live price and refund terms for your country, and buy only from the official page — not a marketplace reseller. Nothing here is medical advice, and results genuinely vary from person to person.</p>
+      <p>Read the ingredient list for allergens, confirm the live price and refund terms for your country, and buy only from the official page — not a marketplace reseller. Nothing here is medical advice, and results genuinely vary from person to person. Hair care basics sit in the <a href="shop.html?store=meesho">Meesho hair care picks</a>.</p>
       <div class="callout">
         <strong>My honest take</strong>
         <p>The ingredient story and the liposomal delivery are more thoughtful than the average hair gummy. But it is a daily habit for at least two months, not a quick fix — so start only if you can commit to that.</p>

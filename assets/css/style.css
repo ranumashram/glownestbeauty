@@ -465,6 +465,10 @@ button { font-family: inherit; }
 .reveal { opacity: 0; transform: translateY(18px); }
 .reveal.in { opacity: 1; transform: none; transition: opacity .7s ease, transform .7s ease; }
 
+/* ---------- post affiliate disclosure ---------- */
+.post-disclosure { margin: 0 0 20px; padding: 10px 14px; border-left: 3px solid var(--rose); background: var(--rose-soft, #fdf1ef); border-radius: 0 12px 12px 0; font-size: .84rem; line-height: 1.55; color: var(--ink-soft); }
+.post-disclosure a { color: var(--rose-deep); text-decoration: underline; }
+
 /* ---------- cookie consent ---------- */
 .cookie-bar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 95;
